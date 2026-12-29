@@ -67,6 +67,54 @@ Check these points before you run AyChess. You do not need to install Python, No
 
 Your settings, keys and tokens are saved only on your computer in `%APPDATA%\AyChess`. No key is inside the zip or the exe.
 
+## Keys and AI: what you need to connect
+
+AyChess works without any key. The built-in coach gives a rule-based note for every move. The items below are optional, and each one is added inside **Settings** in the app.
+
+### 1. Lichess token (optional)
+
+You need a free Lichess personal API token only for:
+
+- **Play Online** (real games on Lichess), and
+- **Lichess rated explorer** data in OwnBoard.
+
+How to connect it:
+
+1. Open `https://lichess.org/account/oauth/token`.
+2. Create a token and select the `board:play` scope for Play Online (plus the read scopes if you want your Lichess games and the rated explorer).
+3. In AyChess open **Settings -> Lichess API**, paste the token and press **Connect**.
+4. Press **Reset token** to remove it.
+
+The token is saved in `%APPDATA%\AyChess\settings.json` on your PC and is never shown again. It never goes to the frontend. Your account name appears only in the app.
+
+### 2. AI explainer model (optional)
+
+The AI text in move review comes from one of two choices. You pick one in **Settings -> AI explanation model**:
+
+| Choice | What you need | How to set it up |
+| --- | --- | --- |
+| **Connect an API** | An API key from one provider and internet | Press **Connect an API**, choose a provider, paste your key and press **Connect**. The key is checked with the provider, saved encrypted, and then you pick a model from the provider's list (with search and All / Free / Paid filters). |
+| **Local** | A `.gguf` model file that you download yourself, and about 3 GB of RAM for a 4B model | Press **Local**, then **Select model (.gguf)** and pick any `.gguf` file on your computer. AyChess saves only the file path. It does not scan folders and does not copy the model. Press **Clear** to remove it. |
+
+Supported API providers and where to create a key:
+
+| Provider | Where to get a key |
+| --- | --- |
+| Google Gemini | `aistudio.google.com/apikey` |
+| Groq | `console.groq.com/keys` |
+| OpenRouter | `openrouter.ai/keys` (AyChess offers the free models) |
+| OpenAI | `platform.openai.com/api-keys` |
+| Anthropic Claude | `console.anthropic.com/settings/keys` |
+| DeepSeek | `platform.deepseek.com/api_keys` |
+
+Good to know:
+
+- **A new user needs no key from you.** Each user adds his own key or picks his own model file.
+- API keys are encrypted with Windows DPAPI and saved in `%APPDATA%\AyChess\ai_keys.dat`. They are never shown again after saving. Use **Reset key** to remove one.
+- A local model can be any `.gguf` file, for example `Qwen3.5-4B-Q4_K_M.gguf`. It is not included in the zip. You can also set `AYCHESS_MODEL_PATH` to a full `.gguf` file path; this overrides the file picked in Settings.
+- AI text is checked against the board facts before it is shown. If no key or model is set, or the check fails, the app shows the built-in coach note instead.
+- The Lichess token and the AI keys are separate. A Lichess token does not enable AI text, and an AI key does not enable Play Online.
+
 ## Honest status: a young project that is still growing
 
 AyChess is a real working app, but it is version 1.0 and still growing. We tell you this openly, because trust matters more than hype.
