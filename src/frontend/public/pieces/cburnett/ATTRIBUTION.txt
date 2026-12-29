@@ -1,0 +1,6 @@
+Chess piece artwork: Cburnett SVG set
+Author: Colin M. L. Burnett
+Source: https://github.com/lichess-org/lila/tree/master/public/piece/cburnett
+Upstream Lichess license notice: https://github.com/lichess-org/lila/blob/master/COPYING.md
+License stated by Lichess for this directory: GNU General Public License, version 2 or later (GPL-2.0+).
+The twelve SVG files in this directory are upstream piece artwork and are included unchanged.

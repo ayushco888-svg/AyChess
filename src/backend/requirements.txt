@@ -1,0 +1,8 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+python-chess==1.999
+llama-cpp-python>=0.3.46
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+pywebview==5.2

@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.tsbuildinfo
+
+# Frontend build
+src/frontend/dist/
+dist/frontend/
+src/frontend/vite.config.js
+src/frontend/vite.config.d.ts
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PyInstaller
+*.spec
+*.manifest
+build/
+dist/*.exe
+
+# Logs
+*.log
+
+# Local config and data
+.env
+.env.local
+settings.json
+ai_keys.dat
+aychess.db*
+*.gguf
+Model/selected_model_path.txt
+
+# Stockfish binary (large, don't commit)
+stockfish
+stockfish.exe
+*.nnue
+
+# Tools and temp
+tmp/
+.freebuff/
+.cloud-attachments/
+
+# Coverage
+.coverage
+htmlcov/

@@ -1,0 +1,3 @@
+Piece sets in this folder come from the Lichess project (lichess-org/lila, public/piece):
+cburnett, staunty, anarcandy, california, maestro, merida.
+Each set keeps its own license from the Lichess repository (GPL-2.0-or-later / CC BY-SA 4.0 as stated there).
