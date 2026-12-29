@@ -49,7 +49,23 @@ AyChess is **free and open source** software, released under the [MIT License](L
 
 The zip already includes `stockfish.exe`, the built frontend, the full source code and all docs. You do not need to install Node.js, Python or Stockfish.
 
-**Requirement:** Microsoft Edge WebView2 Runtime. It is already present on Windows 10 and Windows 11. If the app does not open, install it from [Microsoft](https://go.microsoft.com/fwlink/p/?LinkId=2124703).
+## Requirements before you install
+
+Check these points before you run AyChess. You do not need to install Python, Node.js, Stockfish or any plugin.
+
+| Item | Needed? | Details |
+| --- | --- | --- |
+| **Windows 10 or Windows 11, 64-bit (x64)** | Yes | The app is a Windows x64 program. It does not run on 32-bit Windows, macOS or Linux. |
+| **Microsoft Edge WebView2 Runtime** | Yes | This runtime shows the AyChess window. It is already installed on almost all Windows 10 and Windows 11 computers. If AyChess does not open, install the Evergreen Bootstrapper from [Microsoft](https://go.microsoft.com/fwlink/p/?LinkId=2124703), then start AyChess again. |
+| **Free disk space** | Yes | About 1 GB free. The zip is about 488 MB and you unzip it before you run it. |
+| **Python, Node.js, Stockfish** | No | All of them are inside the zip. Do not install them to use the app. |
+| **Browser plugins or extensions** | No | AyChess uses its own window. It needs no browser and no plugin. |
+| **Internet** | Optional | Needed only for Play Online, public account search, opening explorer and API-based AI text. Playing, analysis and game review work offline. |
+| **AI API key (one of six providers)** | Optional | Add your own key in **Settings -> AI explanation model -> Connect an API**. Without a key, the rule-based coach still works. |
+| **Local GGUF model file (`.gguf`)** | Optional | If you want offline AI text, pick your own model file in **Settings -> AI explanation model -> Local -> Select model (.gguf)**. The model file is not in the zip. |
+| **Lichess API token** | Optional | Needed only for Play Online and the Lichess rated explorer. Create a free token at `lichess.org/account/oauth/token` and add it in **Settings -> Lichess API**. |
+
+Your settings, keys and tokens are saved only on your computer in `%APPDATA%\AyChess`. No key is inside the zip or the exe.
 
 ## Honest status: a young project that is still growing
 
